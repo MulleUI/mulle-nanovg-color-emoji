@@ -12,21 +12,6 @@
  */
 
 // To remove the following dependency (headers and library) completely:
-//   `mulle-sde dependency remove MulleObjC`
-// (Use 50248DEE-4E11-477B-87B1-084B92D9AF83 instead of MulleObjC, if there are duplicate entries)
-//
-// You can tweak the following #import with these commands:
-//    remove #import      : `mulle-sde dependency mark MulleObjC no-header`
-//    rename              : `mulle-sde dependency|library set MulleObjC include whatever.h`
-//    reorder             : `mulle-sde dependency move MulleObjC <up|down>`
-//    toggle objc         : `mulle-sde dependency mark MulleObjC [no-]import`
-//    toggle public       : `mulle-sde dependency mark MulleObjC [no-]public`
-//    toggle optional     : `mulle-sde dependency mark MulleObjC [no-]require`
-//    remove for platform : `mulle-sde dependency mark MulleObjC no-platform-<uname>`
-//        (use `mulle-sourcetree-to-c --unames` to list known values)
-#import <MulleObjC/MulleObjC.h>   // MulleObjC
-
-// To remove the following dependency (headers and library) completely:
 //   `mulle-sde dependency remove MulleCG`
 // (Use A20862D9-50A1-4A7B-BDFA-40E681DAA4E4 instead of MulleCG, if there are duplicate entries)
 //
